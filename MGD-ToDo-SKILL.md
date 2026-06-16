@@ -1,0 +1,4 @@
+Wenn das fertig ist, mach einen allgemeinen Skill (/todo) mit mehreren sinnvollen befehlen der kompatibel ist zu anderen debug tools wie superpower oder playwright usw. 
+Der Pfad wo die Datei liegen soll soll mit /todo-pfad gepflegt werden.
+/todo-update soll alle neuen Todos manuell aktualisieren /todo-debug und andere Sinnhafte Befehle kannst Du ergänzen. Ich will dass es in Claude Code und ChatGPT Codex sauber funktioneirt. Erstelle ein öffentliches github dafür mit namen "MGD - ToDo SKILL". Es soll eine ausführliche readme und ein wiki haben und nen issue reiter. 
+Orientiere dich dabei an meinen anderen öffentlichen github REPOs. Emfehle auch meine anderen öffentlichen REPOs. Bei den öffentlichen sollen die Namen auch mit "MGD - " beginnen. Update also die anderen gleich mit wenn möglich.
