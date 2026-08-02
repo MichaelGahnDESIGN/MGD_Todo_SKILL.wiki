@@ -1,10 +1,11 @@
 # Setup — Installation und Konfiguration
 
-## Voraussetzungen
-
-- Claude Code (CLI) oder ChatGPT Codex
-- Git-Projekt (oder beliebiger Ordner)
-- Moderner Browser für die TODO.html
+> [!NOTE]
+> **👤 FÜR ENTWICKLER**
+>
+> - Claude Code (CLI) oder ChatGPT Codex
+> - Git-Projekt (oder beliebiger Ordner)
+> - Moderner Browser für die TODO.html
 
 ---
 
@@ -25,56 +26,65 @@ cp path/to/MGD-ToDo-SKILL/todo/TODO.template.html PROJEKT/TODO/TODO.html
 
 ## Schritt 2: Skill installieren
 
-### Option A — Global (Claude Code, empfohlen)
-
-```bash
-mkdir -p ~/.claude/skills/todo
-curl -o ~/.claude/skills/todo/SKILL.md \
-  https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
-```
-
-Danach ist `/todo` in jeder Claude-Code-Session verfügbar.
-
-### Option B — Projekt-lokal (Claude Code)
-
-```bash
-mkdir -p .claude/commands
-curl -o .claude/commands/todo.md \
-  https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
-```
-
-### Option C — ChatGPT Codex
-
-```bash
-mkdir -p .codex/commands
-curl -o .codex/commands/todo.md \
-  https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
-```
-
-Nutzung:
-```bash
-codex --instructions .codex/commands/todo.md "/todo"
-```
+> [!NOTE]
+> **👤 FÜR ENTWICKLER**
+>
+> ### Option A — Global (Claude Code, empfohlen)
+>
+> ```bash
+> mkdir -p ~/.claude/skills/todo
+> curl -o ~/.claude/skills/todo/SKILL.md \
+>   https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
+> ```
+>
+> Danach ist `/todo` in jeder Claude-Code-Session verfügbar.
+>
+> ### Option B — Projekt-lokal (Claude Code)
+>
+> ```bash
+> mkdir -p .claude/commands
+> curl -o .claude/commands/todo.md \
+>   https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
+> ```
+>
+> ### Option C — ChatGPT Codex
+>
+> ```bash
+> mkdir -p .codex/commands
+> curl -o .codex/commands/todo.md \
+>   https://raw.githubusercontent.com/MichaelGahnDESIGN/MGD-ToDo-SKILL/main/SKILL.md
+> ```
+>
+> Nutzung:
+> ```bash
+> codex --instructions .codex/commands/todo.md "/todo"
+> ```
 
 ---
 
 ## Schritt 3: Pfad konfigurieren
 
-```
-/todo-pfad PROJEKT/TODO/TODO.html
-```
-
-Oder manuell: Erstelle `PROJEKT/TODO/.todo-config` mit dem Pfad (eine Zeile).
+> [!NOTE]
+> **👤 FÜR ENTWICKLER**
+>
+> ```
+> /todo-pfad PROJEKT/TODO/TODO.html
+> ```
+>
+> Oder manuell: Erstelle `PROJEKT/TODO/.todo-config` mit dem Pfad (eine Zeile).
 
 ---
 
 ## Schritt 4: Ersten Einsatz
 
-```
-/todo-debug     # Validierung, Statistik
-/todo-add "Mein erstes Todo"
-/todo           # Übersicht
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```
+> /todo-debug     # Validierung, Statistik
+> /todo-add "Mein erstes Todo"
+> /todo           # Übersicht
+> ```
 
 ---
 
@@ -92,13 +102,14 @@ Alle Funktionen (Suche, Filter, Sortierung) laufen lokal ohne Server.
 
 ## `.gitignore` anpassen
 
-Die Config-Datei sollte ignoriert werden:
-
-```gitignore
-PROJEKT/TODO/.todo-config
-```
-
-Die `TODO.html` selbst sollte **committed** werden (Versionierung der Todos).
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Die Config-Datei sollte ignoriert werden:
+>
+> ```gitignore
+> PROJEKT/TODO/.todo-config
+> ```
+>
+> Die `TODO.html` selbst sollte **committed** werden (Versionierung der Todos).
 
 ---
 
