@@ -13,14 +13,27 @@ Willkommen im Wiki des **MGD ToDo SKILL** — dem universellen Todo-Management f
 
 | Befehl | Funktion |
 |--------|---------|
+| `/todo-setup` | Projekt einmalig einrichten |
 | `/todo` | Übersicht offener Todos nach Priorität |
 | `/todo-add <titel>` | Neues Todo hinzufügen |
 | `/todo-close <id>` | Todo als erledigt markieren |
 | `/todo-update` | Status interaktiv aktualisieren |
 | `/todo-pfad <pfad>` | Pfad zur TODO.html setzen |
-| `/todo-sync` | Aus Projekt-Quellen importieren |
 | `/todo-debug` | HTML validieren + Statistik |
+| `/todo-migrate` | Bestehende Datei auf aktuellen Stand bringen |
+| `/todo-cleanup` | Alte erledigte Todos entfernen |
+| `/todo-sync` | Aus Projekt-Quellen importieren |
 | `/todo-export` | Markdown-Export aller offenen Todos |
+
+## Aktueller Stand
+
+Version **1.1.1** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
+
+- **Seit 1.1.0:** Zeitstempel an jedem Todo, erledigte aus- und einblenden, alte erledigte aufräumen
+- **Seit 1.0.0:** IDs `TNNN` statt `T-NNN`, Kategorien und Unterkategorien als Freitext, Gruppieren-Ansicht
+
+> [!IMPORTANT]
+> Bestehende Projekte einmalig `/todo-migrate` aufrufen lassen — der Befehl erkennt selbst, auf welchem Stand die Datei ist, und macht nur das Nötige.
 
 ## Warum eine HTML-Datei?
 

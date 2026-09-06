@@ -57,7 +57,8 @@ Repo: [MGD-ProjectClean-Skill](https://github.com/MichaelGahnDESIGN/MGD-ProjectC
 > **🤖 FÜR KI-AGENTEN** — Nach einem fehlgeschlagenen Testlauf Todos eintragen:
 >
 > ```
-> /todo-add "E2E: Service-Worker-Test schlägt auf webkit fehl" --kat=playtest --prio=mittel
+> /todo-add "E2E: Service-Worker-Test schlägt auf webkit fehl"
+> # Dialog: Kategorie playtest, Priorität mittel
 > ```
 >
 > Oder via `/todo-sync` wenn Playwright-Ergebnisse in einer `.md`-Datei dokumentiert sind.
@@ -70,7 +71,8 @@ Repo: [MGD-ProjectClean-Skill](https://github.com/MichaelGahnDESIGN/MGD-ProjectC
 > **🤖 FÜR KI-AGENTEN** — Direkt aus einer Superpower-Finding ein Todo anlegen:
 >
 > ```
-> /todo-add "Sicherheitslücke: CORS-Header fehlen auf /api/assets" --kat=infra --prio=kritisch
+> /todo-add "Sicherheitslücke: CORS-Header fehlen auf /api/assets"
+> # Dialog: Kategorie sicherheit, Priorität kritisch
 > ```
 
 ---
@@ -106,5 +108,7 @@ Repo: [MGD-ProjectClean-Skill](https://github.com/MichaelGahnDESIGN/MGD-ProjectC
 > 2. **`/todo-sync`** → Todos landen in der HTML
 > 3. **Todos prüfen** → `/todo` gibt Prioritäten
 > 4. **Feature bauen** → Todos werden abgearbeitet
-> 5. **`/todo-close T-NNN`** → Erledigtes markieren
+> 5. **`/todo-close TNNN`** → Erledigtes markieren
 > 6. **`/dev`** → Deploy mit sauberem Todo-Stand
+>
+> Alle paar Monate zusätzlich **`/todo-cleanup`**, damit sich erledigte Todos nicht endlos stapeln.
