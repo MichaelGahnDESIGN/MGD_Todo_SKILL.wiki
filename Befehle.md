@@ -15,6 +15,7 @@ Alle Befehle stehen in der [SKILL.md](https://github.com/MichaelGahnDESIGN/MGD_T
 | [`/todo-cleanup`](#todo-cleanup) | Alte erledigte Todos entfernen |
 | [`/todo-sync`](#todo-sync) | Aus Projekt-Quellen importieren |
 | [`/todo-export`](#todo-export) | Markdown-Export |
+| [`/info`](#info) | Projekt-Status-Schnappschuss |
 
 ---
 
@@ -208,4 +209,41 @@ Alle Befehle stehen in der [SKILL.md](https://github.com/MichaelGahnDESIGN/MGD_T
 > | T004 | Freunde-System (Backend + UI)    | Hoch   | Features › Sozial  | Offen  |
 > | T005 | Crafting Phase 2 — Editor-UI     | Hoch   | Features › Editor  | Offen  |
 > | T006 | Forschung-Tab: Demnächst-Badge   | Mittel | Features           | Offen  |
+> ```
+
+---
+
+## `/info`
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Kompakter Projekt-Status-Schnappschuss: Git-Zustand,
+> Todo-Statistik und optional ein Live-Check, alles in wenigen Zeilen zum
+> Überfliegen. Ergänzt `/todo` (Fokus auf die Aufgabenliste) um den
+> Gesamtblick auf das Repo.
+>
+> ```
+> /info
+> /info https://example.com
+> ```
+>
+> Ablauf:
+> 1. **Git-Zustand** — Branch, `git status --short` (sauber oder
+>    zusammengefasst, keine volle Liste bei vielen Dateien), letzter Commit
+>    (Kurzhash, Betreff, relative Zeit), Abgleich mit dem
+>    Remote-Tracking-Branch (`git rev-list --left-right --count HEAD...@{u}`).
+>    Kein Tracking-Branch/kein Remote → dieser Teilsatz entfällt einfach,
+>    kein Fehler.
+> 2. **Todo-Statistik** — dieselbe Logik wie am Ende von `/todo-debug`
+>    (Offen / In Arbeit / Erledigt / Gesamt, Kategorien-Anzahl). Keine
+>    TODO.html vorhanden → Abschnitt entfällt.
+> 3. **Optionaler Live-Check** — nur bei erkennbarer Live-URL (Argument,
+>    `package.json`-Feld o. ä.): einfacher Statuscode-Check per `curl`.
+>    Keine erkennbare URL → wird nicht geraten, Abschnitt entfällt.
+>
+> Beispielausgabe:
+> ```
+> 📍 Branch: main (im Sync mit origin/main)
+> 📝 Git: sauber (keine offenen Änderungen)
+> 🕒 Letzter Commit: a1b2c3d "release(v0.18.2): ..." (vor 2 Std.)
+> ✅ Todos: 12 Offen · 3 In Arbeit · 71 Erledigt (86 gesamt, 9 Kategorien)
 > ```

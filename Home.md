@@ -24,11 +24,13 @@ Willkommen im Wiki des **MGD ToDo SKILL** — dem universellen Todo-Management f
 | `/todo-cleanup` | Alte erledigte Todos entfernen |
 | `/todo-sync` | Aus Projekt-Quellen importieren |
 | `/todo-export` | Markdown-Export aller offenen Todos |
+| `/info` | Projekt-Status-Schnappschuss: Git-Zustand, Todo-Statistik, optionaler Live-Check |
 
 ## Aktueller Stand
 
-Version **1.1.1** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
+Version **1.2.0** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
 
+- **Seit 1.2.0:** `/info` — kompakter Projekt-Status-Schnappschuss (Git, Todos, optionaler Live-Check)
 - **Seit 1.1.0:** Zeitstempel an jedem Todo, erledigte aus- und einblenden, alte erledigte aufräumen
 - **Seit 1.0.0:** IDs `TNNN` statt `T-NNN`, Kategorien und Unterkategorien als Freitext, Gruppieren-Ansicht
 
