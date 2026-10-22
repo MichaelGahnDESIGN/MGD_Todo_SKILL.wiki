@@ -9,6 +9,7 @@ Alle Befehle stehen in der [SKILL.md](https://github.com/MichaelGahnDESIGN/MGD_T
 | [`/todo-add`](#todo-add-titel) | Neues Todo anlegen |
 | [`/todo-close`](#todo-close-id) | Todo als erledigt markieren |
 | [`/todo-update`](#todo-update) | Status und Notizen interaktiv ändern |
+| [`/todo-doku [Thema]`](#todo-doku-thema) | Living Documentation, TODO und lokalen Graphify-Index synchronisieren |
 | [`/todo-pfad`](#todo-pfad-pfad) | Pfad zur TODO.html setzen |
 | [`/todo-debug`](#todo-debug) | Struktur prüfen, Statistik |
 | [`/todo-migrate`](#todo-migrate) | Bestehende Datei auf aktuellen Stand bringen |
@@ -16,6 +17,26 @@ Alle Befehle stehen in der [SKILL.md](https://github.com/MichaelGahnDESIGN/MGD_T
 | [`/todo-sync`](#todo-sync) | Aus Projekt-Quellen importieren |
 | [`/todo-export`](#todo-export) | Markdown-Export |
 | [`/info`](#info) | Projekt-Status-Schnappschuss |
+
+---
+
+## `/todo-doku [Thema]`
+
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Hält fachlich zusammengehörige Dokumentationsstände
+> aktuell: erst die kanonische Living Documentation, dann passende Todos und
+> zum Schluss den lokalen Graphify-Index.
+
+Der Agent liest zuerst Projektregeln und vorhandene Änderungen, sucht passende
+Fachseiten und Todo-IDs und kennzeichnet bestätigte Entscheidungen, Vorschläge
+und offene Fragen getrennt. Ein Todo wird nicht allein deshalb geschlossen,
+weil eine Doku aktualisiert wurde. Graphify wird über den Projektbefehl lokal
+neu aufgebaut; generierte Dateien werden nicht von Hand editiert. Secrets,
+ausgeschlossene Ordner und private Backups bleiben unberührt. Es gibt keine
+automatischen Commits, Pushes oder Deployments.
+
+Die vollständige, portable Anweisung liegt im Repository unter
+[`skills/todo-doku/SKILL.md`](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/skills/todo-doku/SKILL.md).
 
 ---
 

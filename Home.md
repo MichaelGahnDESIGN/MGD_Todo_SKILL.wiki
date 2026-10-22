@@ -18,6 +18,7 @@ Willkommen im Wiki des **MGD ToDo SKILL** — dem universellen Todo-Management f
 | `/todo-add <titel>` | Neues Todo hinzufügen |
 | `/todo-close <id>` | Todo als erledigt markieren |
 | `/todo-update` | Status interaktiv aktualisieren |
+| `/todo-doku [Thema]` | Living Documentation, TODO und lokalen Graphify-Index abgleichen |
 | `/todo-pfad <pfad>` | Pfad zur TODO.html setzen |
 | `/todo-debug` | HTML validieren + Statistik |
 | `/todo-migrate` | Bestehende Datei auf aktuellen Stand bringen |
@@ -28,7 +29,7 @@ Willkommen im Wiki des **MGD ToDo SKILL** — dem universellen Todo-Management f
 
 ## Aktueller Stand
 
-Version **1.2.0** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
+Version **1.3.0** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
 
 - **Seit 1.2.0:** `/info` — kompakter Projekt-Status-Schnappschuss (Git, Todos, optionaler Live-Check)
 - **Seit 1.1.0:** Zeitstempel an jedem Todo, erledigte aus- und einblenden, alte erledigte aufräumen
@@ -36,6 +37,14 @@ Version **1.2.0** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_
 
 > [!IMPORTANT]
 > Bestehende Projekte einmalig `/todo-migrate` aufrufen lassen — der Befehl erkennt selbst, auf welchem Stand die Datei ist, und macht nur das Nötige.
+
+## Living Documentation gemeinsam aktuell halten
+
+`/todo-doku [Thema]` hält zusammengehörige Änderungen an der kanonischen
+Projektdokumentation, passenden Todo-Aufgaben und dem lokalen Graphify-Index
+konsistent. Der Agent prüft zuerst Projektregeln und bestehende Änderungen;
+Commits, Pushes und Deployments führt der Befehl nicht automatisch aus. Die
+Details stehen in [Befehle](/Befehle#todo-doku-thema).
 
 ## Warum eine HTML-Datei?
 
