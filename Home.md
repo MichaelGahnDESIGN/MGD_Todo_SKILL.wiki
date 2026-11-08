@@ -29,8 +29,9 @@ Willkommen im Wiki des **MGD ToDo SKILL** — dem universellen Todo-Management f
 
 ## Aktueller Stand
 
-Version **1.3.0** — siehe [Releases](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/CHANGELOG.md).
+Version **1.4.0** — siehe [Release](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases/tag/v1.4.0) und [CHANGELOG.md](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/v1.4.0/CHANGELOG.md).
 
+- **Seit 1.4.0:** `/todo-doku` für den gemeinsamen Dokumentationsabgleich; projektlokale Codex-Installation als `$todo-doku` unter `.agents/skills/`. Das Release enthält auch die bereits integrierten Befehle `/wissen` und `/wissen-ansehen`.
 - **Seit 1.2.0:** `/info` — kompakter Projekt-Status-Schnappschuss (Git, Todos, optionaler Live-Check)
 - **Seit 1.1.0:** Zeitstempel an jedem Todo, erledigte aus- und einblenden, alte erledigte aufräumen
 - **Seit 1.0.0:** IDs `TNNN` statt `T-NNN`, Kategorien und Unterkategorien als Freitext, Gruppieren-Ansicht

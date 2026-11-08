@@ -38,6 +38,12 @@ automatischen Commits, Pushes oder Deployments.
 Die vollständige, portable Anweisung liegt im Repository unter
 [`skills/todo-doku/SKILL.md`](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/skills/todo-doku/SKILL.md).
 
+Seit [v1.4.0](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/releases/tag/v1.4.0)
+ist der Befehl Bestandteil des veröffentlichten Pakets. In Claude Code
+`/todo-doku [Thema]` verwenden; in Codex den projektlokalen Skill mit
+`$todo-doku` oder im Skill-Selektor aufrufen. Die geprüfte Installation steht
+im [README](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/v1.4.0/README.md#installation).
+
 ---
 
 ## `/todo-setup`
